@@ -17,5 +17,17 @@ This value must be supplied in the request header **Authorization: Basic <base64
 In addition, the API is only accessible via [HTTPS](https://en.wikipedia.org/wiki/HTTPS).
 
 # Retrieve By Id
+GET /api/BankStatement/Get/{Id}
+
+Response Code: 200
+Response Content Type: application/json
+Response Body: Json Bank Statement
 
 # Retrieve By Email
+GET /api/BankStatement/Token?token={token}
+
+The token is the email of the accepted lead encoded via Base64
+
+Response Code: 200
+Response Content Type: application/json
+Response Body: Json Bank Statement
