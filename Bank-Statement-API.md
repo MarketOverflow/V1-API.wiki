@@ -1,3 +1,7 @@
+Market Overflow Bank Statement API is available for lenders to retrieve a read-only copy of the bank statement submitted by the lead on time of processing.
+
+# Authentication
+
 Market Overflow Bank Statement API uses [Basic Authentication](https://swagger.io/docs/specification/authentication/basic-authentication/).
 
 You must encode your given username and password joined by a single colon using [base64](https://en.wikipedia.org/wiki/Base64).
@@ -11,3 +15,5 @@ This value must be supplied in the request header **Authorization: Basic <base64
 **Request Header**: Authorization: **Basic b3ZmIDozS1FjZCtQJA==**
 
 In addition, the API is only accessible via [HTTPS](https://en.wikipedia.org/wiki/HTTPS).
+
+# Retrieve By Id
