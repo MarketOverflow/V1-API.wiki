@@ -1,4 +1,4 @@
-Market Overflow Bank Statement API is available for lenders to retrieve a read-only copy of the bank statement submitted by the lead on time of processing.
+Market Overflow Bank Statement API is available for lenders to retrieve a read-only copy of the bank statement submitted by the lead they have accepted on time of processing.
 
 # Authentication
 
