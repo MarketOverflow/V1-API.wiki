@@ -17,3 +17,5 @@ This value must be supplied in the request header **Authorization: Basic <base64
 In addition, the API is only accessible via [HTTPS](https://en.wikipedia.org/wiki/HTTPS).
 
 # Retrieve By Id
+
+# Retrieve By Email
