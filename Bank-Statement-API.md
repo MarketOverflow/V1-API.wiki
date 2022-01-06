@@ -19,6 +19,8 @@ In addition, the API is only accessible via [HTTPS](https://en.wikipedia.org/wik
 # Retrieve By Id
 GET /api/BankStatement/Get/{Id}
 
+The Id is the tracking Id provided by Overflow when referring a lead.
+
 Response Code: 200
 
 Response Content Type: application/json
