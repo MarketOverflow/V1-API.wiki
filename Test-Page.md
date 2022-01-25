@@ -75,11 +75,8 @@ e.g.  www.affiliatesite.com.au
    <td>The title of customer. Valid values are:
 
     Mr
-
     Ms
-
     Mrs
-
     Miss
    </td>
   </tr>
@@ -147,9 +144,7 @@ e.g. 1976-10-20
    <td>The residential status of the customer. Valid values are:
 
         Rent
-
         Own
-
         Living with friends / family
    </td>
   </tr>
@@ -163,15 +158,10 @@ e.g. 1976-10-20
    <td>The employment status of the customer. Valid values are
 
         Full time
-
         Part time
-
         Self-employed
-
         Centrelink
-
         Unemployed
-
         Casual
    </td>
   </tr>
@@ -197,33 +187,19 @@ Format: 1000.00
 Valid values are:
 
         Business expenses
-
         Car Maintenance / Rego
-
         Repaying Existing Debt
-
         Child / Dependent Related Expenses
-
         Education & Training
-
         Entertainment / Leisure / Gifts
-
         Everyday living
-
         Home Improvements/Goods /Furniture
-
         Luxury Purchase
-
         Medical / Dental
-
         Mortgage / Rent / Bond
-
         Personal Care
-
         Travel / Holiday
-
         Utilities
-
         Other
    </td>
   </tr>
@@ -246,18 +222,10 @@ Valid values are:
    </td>
    <td>This field is where the Product Description can be determined.  
 Valid values are:
-
  
-    SACC
-	
-
- 
+    SACC 
     MACC
-	
-
-
-    PL
-	
+    PL	
    </td>
   </tr>
   <tr>
@@ -392,22 +360,13 @@ true/false
    </td>
    <td>The address' state code of the customer.
 
-        E.G.
-
         QLD
-
         NSW
-
         SA
-
         TAS
-
         VIC
-
         WA
-
         NT
-
         ACT
    </td>
   </tr>
@@ -420,43 +379,14 @@ true/false
    </td>
    <td>The address' state name of the customer and it (should be the following below.)
 
-<table>
-  <tr>
-   <td>        Queensland
-   </td>
-  </tr>
-  <tr>
-   <td>        New South Wales
-   </td>
-  </tr>
-  <tr>
-   <td>        South Australia
-   </td>
-  </tr>
-  <tr>
-   <td>        Tasmania
-   </td>
-  </tr>
-  <tr>
-   <td>        Victoria
-   </td>
-  </tr>
-  <tr>
-   <td>        Western Australia
-   </td>
-  </tr>
-  <tr>
-   <td>        Northern Territory
-
-        Australian Capital Territory
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-  </tr>
-</table>
-
+  Queensland  
+  New South Wales
+  South Australia
+  Tasmania
+  Victoria
+  Western Australia
+  Northern Territory
+  Australian Capital Territory
 
    </td>
   </tr>
@@ -658,11 +588,8 @@ true/false
 Valid values are
 
 Less than 3 months
-
 3 months to 1 year
-
 More than 1 year
-
    </td>
   </tr>
   <tr>
@@ -711,17 +638,8 @@ No currency symbols or comma separations. Format: 1000.00
    </td>
    <td>The pay frequency of customer. Valid values are
 
-
     Weekly
-
-
-
-
     Fortnightly
-
-
-
-
     Monthly
 
 
@@ -824,23 +742,9 @@ true/false
    </td>
    <td>The expense frequency of customer.
 
-
-
-
     Weekly
-
-
-
-
     Fortnightly
-
-
-
-
     Monthly
-
-
-
    </td>
   </tr>
   <tr>
@@ -925,8 +829,3 @@ true/false
    </td>
   </tr>
 </table>
-
-
-
-
-
