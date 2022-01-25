@@ -711,14 +711,19 @@ No currency symbols or comma separations. Format: 1000.00
    </td>
    <td>The pay frequency of customer. Valid values are
 
-
+<em>
     Weekly
+</em>
 
+<em>
 
     Fortnightly
+</em>
 
+<em>
 
     Monthly
+</em>
 
    </td>
   </tr>
@@ -820,20 +825,20 @@ true/false
    <td>The expense frequency of customer.
 
 
-<table>
-  <tr>
-   <td>        Weekly
-   </td>
-  </tr>
-  <tr>
-   <td>        Fortnightly
-   </td>
-  </tr>
-  <tr>
-   <td>        Monthly
-   </td>
-  </tr>
-</table>
+
+<em>
+    Weekly
+</em>
+
+<em>
+
+    Fortnightly
+</em>
+
+<em>
+
+    Monthly
+</em>
 
 
    </td>
