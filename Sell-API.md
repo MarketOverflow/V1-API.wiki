@@ -31,7 +31,9 @@ REST Endpoints:
 ## Affiliate Account
 Before the affiliates can communicate to our API, they must secure the username 
 and password, which will be required as part of the parameters when submitting a request.
-`<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/" xmlns:lead="http://schemas.datacontract.org/2004/07/Leadmarketplace.Pingtree.Contract">
+
+```
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/" xmlns:lead="http://schemas.datacontract.org/2004/07/Leadmarketplace.Pingtree.Contract">
    <soapenv:Header/>
    <soapenv:Body>
       <tem:Sell>         
@@ -41,4 +43,5 @@ and password, which will be required as part of the parameters when submitting a
          </tem:lead>
       </tem:Sell>
    </soapenv:Body>
-</soapenv:Envelope>`
+</soapenv:Envelope>
+```
