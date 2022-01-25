@@ -94,6 +94,10 @@ If the application is denied, the Sold parameter will return a false response.
 
 ```
 # Request Parameter
+The request takes the following parameters:
+**Required fields are in bold.**
+
+
 <table>
   <tr>
    <td><strong>Parameter</strong>
