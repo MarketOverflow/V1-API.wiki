@@ -26,3 +26,19 @@ You can integrate using REST (REpresentational State Transfer) over HTTP. REST i
 REST Endpoints:
 * https://test.overflow.com.au/api/sell/lead
 * https://www.overflow.com.au/api/sell/lead
+
+# Process
+## Affiliate Account
+Before the affiliates can communicate to our API, they must secure the username 
+and password, which will be required as part of the parameters when submitting a request.
+`<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/" xmlns:lead="http://schemas.datacontract.org/2004/07/Leadmarketplace.Pingtree.Contract">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <tem:Sell>         
+         <tem:lead>            
+            <lead:LeadGenPassword>Password</lead:LeadGenPassword>            
+            <lead:LeadGenUsername>Username</lead:LeadGenUsername>            
+         </tem:lead>
+      </tem:Sell>
+   </soapenv:Body>
+</soapenv:Envelope>`
