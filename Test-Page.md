@@ -74,13 +74,13 @@ e.g.  www.affiliatesite.com.au
    </td>
    <td>The title of customer. Valid values are:
 
-<em>    Mr</em>
+    Mr
 
-<em>    Ms</em>
+    Ms
 
-<em>    Mrs</em>
+    Mrs
 
-<em>    Miss</em>
+    Miss
    </td>
   </tr>
   <tr>
@@ -196,35 +196,35 @@ Format: 1000.00
    <td>The purpose of the loan of the customer.  
 Valid values are:
 
-<em>        Business expenses</em>
+        Business expenses
 
-<em>        Car Maintenance / Rego</em>
+        Car Maintenance / Rego
 
-<em>        Repaying Existing Debt</em>
+        Repaying Existing Debt
 
-<em>        Child / Dependent Related Expenses</em>
+        Child / Dependent Related Expenses
 
-<em>        Education & Training</em>
+        Education & Training
 
-<em>        Entertainment / Leisure / Gifts</em>
+        Entertainment / Leisure / Gifts
 
-<em>        Everyday living</em>
+        Everyday living
 
-<em>        Home Improvements/Goods /Furniture</em>
+        Home Improvements/Goods /Furniture
 
-<em>        Luxury Purchase</em>
+        Luxury Purchase
 
-<em>        Medical / Dental</em>
+        Medical / Dental
 
-<em>        Mortgage / Rent / Bond</em>
+        Mortgage / Rent / Bond
 
-<em>        Personal Care</em>
+        Personal Care
 
-<em>        Travel / Holiday</em>
+        Travel / Holiday
 
-<em>        Utilities</em>
+        Utilities
 
-<em>        Other</em>
+        Other
    </td>
   </tr>
   <tr>
@@ -247,17 +247,17 @@ Valid values are:
    <td>This field is where the Product Description can be determined.  
 Valid values are:
 
-<em> 
+ 
     SACC
-	</em>
+	
 
-<em> 
+ 
     MACC
-	</em>
+	
 
-<em>
+
     PL
-	</em>
+	
    </td>
   </tr>
   <tr>
@@ -392,23 +392,23 @@ true/false
    </td>
    <td>The address' state code of the customer.
 
-<em>        E.G.</em>
+        E.G.
 
-<em>        QLD</em>
+        QLD
 
-<em>        NSW</em>
+        NSW
 
-<em>        SA</em>
+        SA
 
-<em>        TAS</em>
+        TAS
 
-<em>        VIC</em>
+        VIC
 
-<em>        WA</em>
+        WA
 
-<em>        NT</em>
+        NT
 
-<em>        ACT</em>
+        ACT
    </td>
   </tr>
   <tr>
@@ -418,37 +418,37 @@ true/false
    </td>
    <td>Required
    </td>
-   <td><em>The address' state name of the customer and it (should be the following below.)</em>
+   <td>The address' state name of the customer and it (should be the following below.)
 
 <table>
   <tr>
-   <td><em>        Queensland</em>
+   <td>        Queensland
    </td>
   </tr>
   <tr>
-   <td><em>        New South Wales</em>
+   <td>        New South Wales
    </td>
   </tr>
   <tr>
-   <td><em>        South Australia</em>
+   <td>        South Australia
    </td>
   </tr>
   <tr>
-   <td><em>        Tasmania</em>
+   <td>        Tasmania
    </td>
   </tr>
   <tr>
-   <td><em>        Victoria</em>
+   <td>        Victoria
    </td>
   </tr>
   <tr>
-   <td><em>        Western Australia</em>
+   <td>        Western Australia
    </td>
   </tr>
   <tr>
-   <td><em>        Northern Territory</em>
+   <td>        Northern Territory
 
-<em>        Australian Capital Territory</em>
+        Australian Capital Territory
    </td>
   </tr>
   <tr>
@@ -711,19 +711,19 @@ No currency symbols or comma separations. Format: 1000.00
    </td>
    <td>The pay frequency of customer. Valid values are
 
-<em>
-    Weekly
-</em>
 
-<em>
+    Weekly
+
+
+
 
     Fortnightly
-</em>
 
-<em>
+
+
 
     Monthly
-</em>
+
 
    </td>
   </tr>
@@ -826,19 +826,19 @@ true/false
 
 
 
-<em>
-    Weekly
-</em>
 
-<em>
+    Weekly
+
+
+
 
     Fortnightly
-</em>
 
-<em>
+
+
 
     Monthly
-</em>
+
 
 
    </td>
