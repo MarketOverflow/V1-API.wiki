@@ -927,3 +927,247 @@ true/false
    </td>
   </tr>
 </table>
+
+# Example Request
+## SOAP
+The following is an example loan application request using SOAP:
+```
+<soapenv:Envelope
+    xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+    xmlns:tem="http://tempuri.org/"
+    xmlns:lead="http://schemas.datacontract.org/2004/07/Leadmarketplace.Pingtree.Contract">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <tem:Sell>
+            <tem:lead>
+               <lead:AcceptAntiHawking>true</lead:AcceptAntiHawking>
+                <lead:Address>
+                    <lead:City>Mount Pleasant</lead:City>
+                    <lead:DateFrom>2016-10-12</lead:DateFrom>
+                    <lead:PostCode>6153</lead:PostCode>
+                    <lead:State>
+                        <lead:Code>WA</lead:Code>
+                        <lead:Name>Western Australia</lead:Name>
+                    </lead:State>
+                    <lead:Street>Parkside Avenue</lead:Street>
+                    <lead:StreetNumber>22</lead:StreetNumber>
+                    <lead:UnitNumber>1D</lead:UnitNumber>
+                </lead:Address>
+                <lead:Bank>
+                    <lead:AccountName>Credit24 Test</lead:AccountName>
+                    <lead:AccountNumber>123456</lead:AccountNumber>
+                    <lead:BankName>NAB</lead:BankName>
+                    <lead:SortCode>000000</lead:SortCode>
+                </lead:Bank>
+             <lead:BankDetailsJsonData />             
+                <lead:Contact>
+                     <lead:Email>test@overflow.com.au</lead:Email>
+                    <lead:Email2>test2@overflow.com.au</lead:Email2>
+                    <lead:Landline></lead:Landline>
+                    <lead:Mobile>0431245665</lead:Mobile>
+                </lead:Contact>
+                <lead:CustomValues></lead:CustomValues>
+                <lead:DateOfBirth>1981-12-30T00:00:00</lead:DateOfBirth>
+                <lead:DriversLicense>96541248</lead:DriversLicense>
+                <lead:Employer>
+                    <lead:Address>
+                        <lead:City>Highway</lead:City>
+                        <lead:DateFrom>2018-08-27T21:06:45.9753426+10:00</lead:DateFrom>
+                        <lead:PostCode>3644</lead:PostCode>
+                        <lead:State>
+                            <lead:Code>NSW</lead:Code>
+                            <lead:Name>New South Wales</lead:Name>
+                        </lead:State>
+                        <lead:Street>Goulburn</lead:Street>
+                        <lead:StreetNumber>6915</lead:StreetNumber>
+                        <lead:UnitNumber>1</lead:UnitNumber>
+                    </lead:Address>
+                    <lead:Contact>
+                        <lead:Email>test@test.com.au</lead:Email>
+                        <lead:Email2></lead:Email2>
+                        <lead:Landline>0477095252</lead:Landline>
+                        <lead:Mobile>0477095252</lead:Mobile>
+                    </lead:Contact>
+                    <lead:Industry>Apparel</lead:Industry>
+                    <lead:JobTitle>Engineer</lead:JobTitle>
+                    <lead:Name>Test Company</lead:Name>
+                    <lead:TimeAtEmployer>3 months to 1 year</lead:TimeAtEmployer>
+                </lead:Employer>
+                <lead:EmploymentStatus>Full time</lead:EmploymentStatus>
+                <lead:Expense>
+                    <lead:Frequency>Fortnightly</lead:Frequency>
+                    <lead:LoanCommitments>200</lead:LoanCommitments>
+                    <lead:Other>0</lead:Other>
+                    <lead:Rent>1000</lead:Rent>
+                </lead:Expense>
+                <lead:FirstName>John</lead:FirstName>
+                <lead:HasOpenLoan>false</lead:HasOpenLoan>
+                <lead:Income>
+                    <lead:Benefits>201</lead:Benefits>
+                    <lead:FollowingPayDate>2018-09-05T00:00:00</lead:FollowingPayDate>
+                    <lead:IsDirectDeposit>false</lead:IsDirectDeposit>
+                    <lead:NetPay>4800</lead:NetPay>
+                    <lead:NextPayDate>2019-02-15</lead:NextPayDate>
+                    <lead:Other>100</lead:Other>
+                    <lead:PayFrequency>Monthly</lead:PayFrequency>
+                </lead:Income>
+                <lead:IpAddress>127.0.0.1</lead:IpAddress>
+				<lead:IsSecured>false</lead:IsSecured>
+                <lead:LastName>Doeyd</lead:LastName>
+                <lead:LeadGenPassword>H*uj7zpyfoB</lead:LeadGenPassword>
+                <lead:LeadGenReferenceId>1</lead:LeadGenReferenceId>
+                <lead:LeadGenUsername>OverflowTest</lead:LeadGenUsername>
+                <lead:LeadgenSite>https://www.test.com.</lead:LeadgenSite>
+                <lead:LoanPurpose>Utilities</lead:LoanPurpose>
+                <lead:MedicareNo>123</lead:MedicareNo>
+                <lead:Notification>
+                    <lead:AutoEmail>true</lead:AutoEmail>
+                    <lead:AutoSMS>false</lead:AutoSMS>
+                </lead:Notification>
+                <lead:ReqLoanAmount>1500</lead:ReqLoanAmount>
+                <lead:ResidentialStatus>Living with friends / family</lead:ResidentialStatus>
+                <lead:TermsAgreed>
+                    <lead:NoBankStatement>false</lead:NoBankStatement>
+                </lead:TermsAgreed>
+                <lead:Title>Ms.</lead:Title>
+            </tem:lead>
+        </tem:Sell>
+    </soapenv:Body>
+</soapenv:Envelope>
+```
+
+## REST
+The following is an example loan application request using REST:
+```
+{
+  "LeadGenUsername": "string",
+  "LeadGenPassword": "string",
+  "LeadGenReferenceId": "string",
+  "LeadgenSite": "string",
+  "HasOpenLoan": true,
+  "Title": "string",
+  "FirstName": "string",
+  "LastName": "string",
+  "DateOfBirth": "2022-01-18T06:33:52.037Z",
+  "DriversLicense": "string",
+  "MedicareNo": "string",
+  "ResidentialStatus": "string",
+  "EmploymentStatus": "string",
+  "Address": {
+    "UnitNumber": "string",
+    "StreetNumber": "string",
+    "Street": "string",
+    "City": "string",
+    "State": {
+      "Code": "string",
+      "Name": "string"
+    },
+    "PostCode": "string",
+    "DateFrom": "2022-01-18T06:33:52.037Z"
+  },
+  "Contact": {
+    "Email": "string",
+    "Email2": "string",
+    "Landline": "string",
+    "Mobile": "string"
+  },
+  "Bank": {
+    "SortCode": "string",
+    "AccountNumber": "string",
+    "AccountName": "string",
+    "BankName": "string"
+  },
+  "Employer": {
+    "Address": {
+      "UnitNumber": "string",
+      "StreetNumber": "string",
+      "Street": "string",
+      "City": "string",
+      "State": {
+        "Code": "string",
+        "Name": "string"
+      },
+      "PostCode": "string",
+      "DateFrom": "2022-01-18T06:33:52.037Z"
+    },
+    "Contact": {
+      "Email": "string",
+      "Email2": "string",
+      "Landline": "string",
+      "Mobile": "string"
+    },
+    "Name": "string",
+    "JobTitle": "string",
+    "TimeAtEmployer": "string",
+    "Industry": "string"
+  },
+  "Income": {
+    "NetPay": 0,
+    "PayFrequency": "string",
+    "Other": 0,
+    "Benefits": 0,
+    "NextPayDate": "2022-01-18T06:33:52.037Z",
+    "FollowingPayDate": "2022-01-18T06:33:52.037Z",
+    "IsDirectDeposit": true
+  },
+  "Expense": {
+    "Frequency": "string",
+    "Rent": 0,
+    "LoanCommitments": 0,
+    "Other": 0
+  },
+  "ReqLoanAmount": 0,
+  "LoanPurpose": "string",
+  "IpAddress": "string",
+  "Product": "string",
+  "IsSecured": "string",
+  "BankDetailsJsonData": "string",
+  "CustomValues": "string",
+  "OwnVehicle": true,
+  "Notification": {
+    "AutoEmail": true,
+    "AutoSMS": true
+  },
+  "TermsAgreed": {
+    "NoBankStatement": true
+  },
+  "BankStatementProcessing": {
+    "TermsAgreed": true,
+    "NoBankStatement": true
+  },
+  "AcceptAntiHawking": true
+}
+```
+# Response
+Overflow returns the following fields in our response:
+<table>
+  <tr>
+   <td><strong>Parameter</strong>
+   </td>
+   <td><strong>Description</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Sold
+   </td>
+   <td>Indicates the request status, expected values are: 
+
+
+True – if the request is a success.
+
+False – if failed request.
+   </td>
+  </tr>
+  <tr>
+   <td>RedirectUrl
+   </td>
+   <td>This will return a URL to which the customer must be redirected in order to complete the application. 
+   </td>
+  </tr>
+  <tr>
+   <td>ErrorMessage
+   </td>
+   <td>The service will provide message if the authentication credential is invalid.
+   </td>
+  </tr>
+</table>
