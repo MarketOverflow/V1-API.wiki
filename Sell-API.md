@@ -57,7 +57,7 @@ Submit the request to the API with the required data/parameters. Please see sect
 Overflow API returns a response message indicating if the application was accepted or denied.
 
 If the application is accepted, the customer must complete the process with the lender that 
-accepted the application. The **RedirectUrl **parameter in the response message provides the URL 
+accepted the application. The **RedirectUrl** parameter in the response message provides the URL 
 to complete the process.
 
 ```
