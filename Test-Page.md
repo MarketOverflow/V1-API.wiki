@@ -9,7 +9,7 @@
    <td>Description
    </td>
   </tr>
-  <tr>
+  <tr style="font-weight:bold">
    <td colspan="4" >Lead
    </td>
   </tr>
