@@ -290,15 +290,13 @@ Valid values are:
         Child / Dependent Related Expenses
         Education & Training
         Entertainment / Leisure / Gifts
-        Everyday living
         Home Improvements/Goods /Furniture
         Luxury Purchase
         Medical / Dental
         Mortgage / Rent / Bond
         Personal Care
         Travel / Holiday
-        Utilities
-        Other
+        Utilities        
    </td>
   </tr>
   <tr>
